@@ -8,9 +8,9 @@ Visit deployed website here: <a target="_blank" href="https://monika-kulig.verce
 
 ## 🚀 Features
 - Page navigation
-- Hero section showcasing my programming summary
-- A section for showcasing my programming projects in a nutshell
-- Email contact form
+- Hero section containing programmer summary
+- A section for showcasing programming projects in a nutshell
+- Email contact form (email automatically sent from contact form to your inbox)
 
 ## 📖 Implemented concepts
 - UI design
