@@ -2,9 +2,9 @@ import { Button } from "@/components/Button.jsx";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { FiGithub, FiLinkedin } from "react-icons/fi";
 import { FaReact, FaGit, FaHtml5, FaCss3Alt } from "react-icons/fa";
-import { BiLogoTypescript } from "react-icons/bi";
+import { BiLogoTypescript, BiLogoPostgresql } from "react-icons/bi";
 import { DiNodejs } from "react-icons/di";
-import { SiMongodb, SiMysql, SiTailwindcss, SiPostman } from "react-icons/si";
+import { SiMongodb, SiTailwindcss, SiGithubcopilot } from "react-icons/si";
 import { IoLogoJavascript } from "react-icons/io5";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton.jsx";
 import { Download } from "lucide-react";
@@ -16,9 +16,10 @@ const skills = [
   { name: "TypeScript", icon: <BiLogoTypescript className="w-15 h-15" /> },
   { name: "JavaScript", icon: <IoLogoJavascript className="w-13 h-15" /> },
   { name: "Node.js", icon: <DiNodejs className="w-15 h-15" /> },
+  { name: "PostgreSQL", icon: <BiLogoPostgresql className="w-15 h-15" /> },
   { name: "MongoDB", icon: <SiMongodb className="w-15 h-15" /> },
-  { name: "SQL", icon: <SiMysql className="w-15 h-15" /> },
   { name: "GIT", icon: <FaGit className="w-15 h-15" /> },
+  { name: "GitHub Copilot", icon: <SiGithubcopilot className="w-15 h-15" /> },
   { name: "Tailwind CSS", icon: <SiTailwindcss className="w-15 h-15" /> },
   { name: "HTML", icon: <FaHtml5 className="w-15 h-15" /> },
   { name: "CSS", icon: <FaCss3Alt className="w-15 h-15" /> },
@@ -170,7 +171,7 @@ export const Hero = () => {
         {/* Skills section */}
         <div className="mt-10 animate-fade-in animation-delay-600">
           <p className="text-sm text-muted-foreground mb-6 text-center">
-            Technologies I work with
+            Technologies I mostly work with at the moment
           </p>
 
           <div className="relative">
