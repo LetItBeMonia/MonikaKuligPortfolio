@@ -70,9 +70,9 @@ export const Hero = () => {
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
                 Hi, I'm Monika Kulig - a software engineer with first hands-on
                 commercial experience. I primarly specialize in JavaScript
-                technologies such as React, TypeScript and Node.js. I build
-                scalable and responsive full-stack web applications with great
-                attention to smallest details.
+                technologies such as React, TypeScript, Node.js and PostgreSQL.
+                I build scalable and responsive end-to-end web applications with
+                great attention to smallest details.
                 {/* Hi, I'm Monika Kulig - a software engineer with hands-on
                 commercial experience and 2+ years of programming experience in general. 
                 I primarly specialize in JavaScript

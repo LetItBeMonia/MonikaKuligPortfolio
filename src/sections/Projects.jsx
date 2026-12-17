@@ -1,23 +1,33 @@
 import { ArrowUpRight } from "lucide-react";
 import { FiGithub } from "react-icons/fi";
-import next_project_img from "../assets/projects/project-next-project.jpg";
+import archery_e_com_img from "../assets/projects/project-archery-e-commerce.jpg";
 import dev_portfolio_img from "../assets/projects/project-dev-portfolio.jpg";
 import calculator_img from "../assets/projects/project-calculator.jpg";
 import company_catalog_img from "../assets/projects/project-company-catalog.jpg";
 
 const projects = [
   {
-    title: "Coming soon...",
-    description: "Archery e-commerce shop.",
-    image: next_project_img,
-    tags: ["React.js", "JavaScript", "Node.js", "SCSS"],
+    title: "Archery e-Commerce (in progress, much more coming soon...)",
+    description:
+      "End-to-end application that currently features an admin panel that was built with Refine Core and includes a list of products, search, filtering and pagination functionalities. See more details on project's GitHub repository. Much more coming soon...",
+    image: archery_e_com_img,
+    tags: [
+      "React.js",
+      "Refine Core",
+      "TypeScript",
+      "Node.js",
+      "JavaScript",
+      "PostgreSQL",
+      "GitHub Copilot (AI)",
+      "CodeRabbit (AI)",
+    ],
     link: "#",
-    github: "#",
+    github: "https://github.com/LetItBeMonia/archery-e-commerce",
   },
   {
     title: "The Portfolio Itself",
     description:
-      "Single page, responsive application made to showcase my programming projects. The website shows my interest in creating CSS animations and was an opportunity to practice my React.js skills. It also gave me a space to learn Tailwind CSS.",
+      "Single page, responsive and interactive application made to showcase my programming projects and my delevoper profile in general. The website shows my interest in front-end development, creating CSS animations and front-end technologies such as React.js and Tailwind CSS.",
     image: dev_portfolio_img,
     tags: ["React.js", "Vite", "Tailwind", "CSS animations"],
     link: "#",
