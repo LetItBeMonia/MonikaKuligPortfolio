@@ -56,10 +56,11 @@ export const Hero = () => {
             {/* Headline */}
             <div className="space-y-4 ">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
-                Turning Your <br />
+                Turning{" "}
                 <span className="text-secondary-foreground glow-text">
                   ideas
                 </span>{" "}
+                <br />
                 into{" "}
                 <span className="inline-span-typewriter-parent">
                   <span className="font-normal text-white inline-span-typewriter-child">
